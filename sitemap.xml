@@ -47,7 +47,7 @@
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/projects/realtime-spc-control-chart/index.html</loc>
+    <loc>https://adymilk.github.io/projects/industrial-ai-agent-platform/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -56,7 +56,7 @@
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/projects/industrial-ai-agent-platform/index.html</loc>
+    <loc>https://adymilk.github.io/projects/realtime-spc-control-chart/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -164,7 +164,7 @@
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/tags/index.html</loc>
+    <loc>https://adymilk.github.io/resume/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -173,7 +173,7 @@
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/resume/index.html</loc>
+    <loc>https://adymilk.github.io/tags/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -236,27 +236,6 @@
 
   
   <url>
-    <loc>https://adymilk.github.io/tags/PHP/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/ThinkPHP/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/Drupal/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://adymilk.github.io/tags/Minitab/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -286,6 +265,55 @@
   
   <url>
     <loc>https://adymilk.github.io/tags/SPC/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/PHP/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/RAG/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/MCP/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/%E5%B7%A5%E4%B8%9A%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/ThinkPHP/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/Drupal/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -340,38 +368,17 @@
     <priority>0.2</priority>
   </url>
   
-  <url>
-    <loc>https://adymilk.github.io/tags/RAG/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/MCP/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/%E5%B7%A5%E4%B8%9A%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
 
   
   <url>
     <loc>https://adymilk.github.io/categories/AI-%E4%B8%8E%E6%95%B0%E6%8D%AE/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/categories/%E5%B7%A5%E4%B8%9A%E6%95%B0%E5%AD%97%E5%8C%96/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -385,7 +392,7 @@
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/categories/%E5%B7%A5%E4%B8%9A%E6%95%B0%E5%AD%97%E5%8C%96/</loc>
+    <loc>https://adymilk.github.io/categories/AI-Agent/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -400,13 +407,6 @@
   
   <url>
     <loc>https://adymilk.github.io/categories/%E5%95%86%E4%B8%9A%E6%A8%A1%E5%BC%8F%E4%B8%8E%E5%88%9B%E6%96%B0/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/categories/AI-Agent/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>

@@ -819,6 +819,12 @@ html.nightmode .theme-moon {
 .prose {
   color: var(--text-secondary);
 }
+.prose h2,
+.prose h3,
+.prose h4,
+.prose h5 {
+  scroll-margin-top: 84px;
+}
 .prose h2 {
   margin: 36px 0 14px;
   font-size: 1.25rem;
