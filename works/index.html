@@ -1,0 +1,212 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="工业数字化与 AI 商业化实践者。专注于工业软件、数据智能与企业 AI 应用，探索技术如何真正解决业务问题，以及创新如何转化为商业价值。"><meta name="keywords" content="王恒, James Wang, 工业数字化, AI 商业化, 智能制造, 工业数据分析, AI Agent, SPC, Minitab, 产品创新"><meta name="description" content="一句话说明                              案例 1 · Minitab COM 桥接服务                                                      核心约束：Minitab 只开放 C# 的 COM 组件接口，而 COM 组件无法被 Web 程序直接调用。          技术">
+<meta property="og:type" content="website">
+<meta property="og:title" content="作品与证据">
+<meta property="og:url" content="https://adymilk.github.io/works/index.html">
+<meta property="og:site_name" content="王恒 · James Wang">
+<meta property="og:description" content="一句话说明                              案例 1 · Minitab COM 桥接服务                                                      核心约束：Minitab 只开放 C# 的 COM 组件接口，而 COM 组件无法被 Web 程序直接调用。          技术">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://techmax.com.cn/uploadfile/2021/0226/20210226105352646.jpg">
+<meta property="article:published_time" content="2018-05-14T07:49:39.000Z">
+<meta property="article:modified_time" content="2026-11-27T05:09:12.763Z">
+<meta property="article:author" content="王恒">
+<meta property="article:tag" content="王恒, James Wang, 工业数字化, AI 商业化, 智能制造, 工业数据分析, AI Agent, SPC, Minitab, 产品创新">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://techmax.com.cn/uploadfile/2021/0226/20210226105352646.jpg"><title>作品与证据 — 王恒 · James Wang</title><link rel="canonical" href="https://adymilk.github.io/works/index.html"><link rel="icon" href="/images/icons/favicon-16x16.png" type="image/png" sizes="16x16"><link rel="icon" href="/images/icons/favicon-32x32.png" type="image/png" sizes="32x32"><link rel="stylesheet" href="/css/index.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"王恒","alternateName":"James Wang","jobTitle":"Industrial Digitalization & AI Practitioner","url":"https://adymilk.github.io"}</script><script>(function() {
+  try {
+    var t = localStorage.getItem('site-theme');
+    if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('nightmode');
+    }
+    var l = localStorage.getItem('site-lang');
+    if (l === 'en') document.documentElement.setAttribute('data-lang', 'en');
+  } catch (e) {}
+})();</script><meta name="generator" content="Hexo 5.4.2"><link rel="alternate" href="/atom.xml" title="王恒 · James Wang" type="application/atom+xml">
+</head><body><header class="site-header" id="site-header"><div class="site-container site-header__inner"><a class="site-brand" href="/"><span class="site-brand__name" data-zh="王恒" data-en="James Wang">王恒</span><span class="site-brand__tag" data-zh="AI &amp; 工业数字化" data-en="Industrial AI">AI &amp; 工业数字化</span></a><nav class="site-nav" aria-label="主导航"><a class="site-nav__link" href="/" data-zh="首页" data-en="HOME">首页</a><a class="site-nav__link" href="/about/" data-zh="关于我" data-en="ABOUT">关于我</a><a class="site-nav__link" href="/insights/" data-zh="行业观察" data-en="INSIGHTS">行业观察</a><a class="site-nav__link" href="/technology/" data-zh="技术实践" data-en="TECHNOLOGY">技术实践</a><a class="site-nav__link" href="/projects/" data-zh="项目作品" data-en="PROJECTS">项目作品</a><a class="site-nav__link" href="/thoughts/" data-zh="思考随笔" data-en="THOUGHTS">思考随笔</a><a class="site-nav__link" href="/speaking/" data-zh="演讲与合作" data-en="SPEAKING">演讲与合作</a></nav><div class="site-controls"><button class="icon-btn" id="search-trigger" type="button" aria-label="搜索文章" title="搜索"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg></button><button class="lang-btn" id="lang-toggle" type="button" aria-label="切换中英文" title="中 / EN">EN</button><button class="icon-btn" id="theme-toggle" type="button" aria-label="切换明暗主题" title="切换明暗主题"><svg class="theme-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg><svg class="theme-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></button><a class="contact-cta" href="mailto:adymilk@icloud.com?subject=个人品牌网站合作与交流" data-zh="联系合作" data-en="Contact">联系合作</a><button class="menu-btn" id="drawer-open" type="button" aria-label="打开菜单"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="7" y2="7"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="17" y2="17"></line></svg></button></div></div></header><div class="mobile-drawer" id="mobile-drawer" aria-hidden="true"><div class="mobile-drawer__backdrop"></div><div class="mobile-drawer__panel"><div class="mobile-drawer__head"><span class="site-brand__name" data-zh="导航菜单" data-en="Navigation">导航菜单</span><button class="icon-btn" id="drawer-close" type="button" aria-label="关闭菜单"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"></path></svg></button></div><nav class="mobile-drawer__nav"><a href="/" data-zh="HOME / 首页" data-en="HOME">HOME / 首页</a><a href="/about/" data-zh="ABOUT / 关于我" data-en="ABOUT">ABOUT / 关于我</a><a href="/insights/" data-zh="INSIGHTS / 行业观察" data-en="INSIGHTS">INSIGHTS / 行业观察</a><a href="/technology/" data-zh="TECHNOLOGY / 技术实践" data-en="TECHNOLOGY">TECHNOLOGY / 技术实践</a><a href="/projects/" data-zh="PROJECTS / 项目作品" data-en="PROJECTS">PROJECTS / 项目作品</a><a href="/thoughts/" data-zh="THOUGHTS / 思考随笔" data-en="THOUGHTS">THOUGHTS / 思考随笔</a><a href="/speaking/" data-zh="SPEAKING / 演讲与合作" data-en="SPEAKING">SPEAKING / 演讲与合作</a></nav></div></div><main class="site-main"><section class="channel-hero"><div class="site-container"><span class="eyebrow">PAGE</span><h1 class="channel-hero__title">作品与证据</h1></div></section><div class="site-container" style="padding:36px 24px 72px"><div class="prose" style="max-width:760px"><!--
+  ===========================================================================
+  这一页是整个门户的 C 位。
+
+  为什么写在最前面：FDE（Forward Deployed Engineer）面试最核心的一轮是
+  「模糊案例拆解」，权重约 30%、通过率最低。面试官要看的是「决策链」，
+  不是你用了什么技术栈。
+
+  每个案例按固定结构写：
+    场景 → 模糊点 → 边界(in/out) → 关键决策(≥2 个备选+代价)
+    → 交付节奏 → 结果(对比基线) → 运营与交接 → 复盘
+
+  ⚠️ 证据分级（这是本页最重要的概念）：
+    L0 声称      — "系统很稳定"，无测量方法。不能算证据，不要写
+    L1 展示      — 截图、架构图、一次成功演示
+    L2 可复现    — 有数据、命令、版本、预期输出，别人能重跑
+                   ← 旗舰案例核心链路至少要到这一级
+    L3 经使用验证 — 有真实试点用户、基线、结果与限制
+
+  ⚠️ 没有真实客户的项目，必须明确标注「模拟企业场景」。
+     调研结论明确说：可信度比规模重要，诚实标注反而加分。
+
+  ⚠️ 每个 TODO(James) 都是需要你填的真实信息。用 `npm run check` 查看残留。
+  ===========================================================================
+-->
+
+
+        <h2 id="一句话说明"   >
+          <a href="#一句话说明" class="heading-link"><i class="fas fa-link"></i></a><a href="#一句话说明" class="headerlink" title="一句话说明"></a>一句话说明</h2>
+      <!-- TODO(James): 用一句话说清这些项目的共性。
+     参考方向（据实调整）：把工业现场的模糊问题做成能跑的系统。 -->
+
+<hr>
+
+        <h2 id="案例-1-·-Minitab-COM-桥接服务"   >
+          <a href="#案例-1-·-Minitab-COM-桥接服务" class="heading-link"><i class="fas fa-link"></i></a><a href="#案例-1-·-Minitab-COM-桥接服务" class="headerlink" title="案例 1 · Minitab COM 桥接服务"></a>案例 1 · Minitab COM 桥接服务</h2>
+      
+    <div class="note-plugin info">
+      <span class="note-plugin__icon note-plugin__icon--info">
+              <i class="fas fa-info-circle"></i>
+            </span>
+      <p><strong>核心约束</strong>：Minitab 只开放 C# 的 COM 组件接口，而 COM 组件<strong>无法被 Web 程序直接调用</strong>。</p>
+    </div>
+  
+
+<p><strong>技术事实</strong>（来自本站技术笔记，已成事实）：</p>
+<ul>
+<li>写了一个 Windows 服务，开机自启</li>
+<li>服务持续轮询一个 HTTP 接口取任务；接口参数含<strong>分析类型、子组大小、判异原则</strong>等变量</li>
+<li>服务收到参数后调用 Minitab COM 组件做统计分析，生成图表与文字说明</li>
+<li>前端调用 Web 接口时必须传**唯一标识 <code>OrderID</code>**（实际是向数据库写一条记录），<br>之后前端循环查询该 <code>OrderID</code> 的结果</li>
+</ul>
+<p><strong>证据等级</strong>：L1 → <!-- TODO(James): 目标至少 L2 --></p>
+
+        <h3 id="决策链"   >
+          <a href="#决策链" class="heading-link"><i class="fas fa-link"></i></a><a href="#决策链" class="headerlink" title="决策链"></a>决策链</h3>
+      <!-- TODO(James): 以下 8 项是本案例最重要的部分，也是面试官唯一会追问的部分。
+     已经给了提示，但事实需要你填 —— 我不知道真实情况，不会替你编。 -->
+
+<ul>
+<li><strong>场景</strong> <!-- TODO(James): 客户是谁（行业即可，如「某汽车零部件厂」）、
+业务背景、谁在用这个系统。如果是内部项目就写内部。 --></li>
+<li><strong>模糊点</strong> <!-- TODO(James): 初始需求里没说清的地方。例如：
+客户只说「想在网上看到 SPC 图」，但没说刷新频率、没说并发用户数、
+没说 Minitab 授权是单机的、没说数据从哪来。 --></li>
+<li><strong>边界（in / out scope）</strong> <!-- TODO(James): 明确划出去的部分。
+例：「不做实时流式，改 N 秒轮询」「不做多租户」。
+⚠️ 划范围本身就是考点 —— FDE 面试最高频的秒拒信号是
+「在 scoping 之前就跳到解决方案」。 --></li>
+<li><strong>关键决策</strong> <!-- TODO(James): 至少两个备选方案 + 各自代价。
+例：备选 A 用 C# 重写分析逻辑（代价：复现不了 Minitab 的判异规则）；
+备选 B 用 COM 桥接（代价：受限于 Windows + Minitab 单机授权）。
+选了 B 的理由是 ___。这个「为什么」是面试官最想听的。 --></li>
+<li><strong>交付节奏</strong> <!-- TODO(James): 从开工到上线分了几个阶段、每阶段交付什么。 --></li>
+<li><strong>结果（对比基线）</strong> <!-- TODO(James): ⚠️ 这一项现在完全缺失，而它最重要。
+原技术笔记里只有技术描述，没有「业务改变了什么」。例：
+原来 ___ 分钟/次 → 现在 ___ 秒/次；原来需要 ___ 人天 → 现在 ___。
+如果确实无法量化，就写「无法量化」并说明为什么 —— 不要编数字。 --></li>
+<li><strong>运营与交接</strong> <!-- TODO(James): 谁在维护、怎么培训用户、有没有文档、
+服务挂了怎么办。原笔记提到「开机后自动运行」，但没提失败重试、
+日志、告警 —— 补上这些描述，能立刻让「生产与可靠性」这一维有证据。 --></li>
+<li><strong>复盘</strong> <!-- TODO(James): 如果重来会怎么改。这一节体现成长性。 --></li>
+</ul>
+
+        <h3 id="可复现证据"   >
+          <a href="#可复现证据" class="heading-link"><i class="fas fa-link"></i></a><a href="#可复现证据" class="headerlink" title="可复现证据"></a>可复现证据</h3>
+      <!-- TODO(James): 这是把案例从 L1 抬到 L2 的关键，也是本页最该补的东西。
+     最低要求四件套：数据（脱敏样本）+ 命令 + 版本 + 预期输出。
+     例：
+       - 环境：Windows Server 20XX + Minitab XX + .NET Framework X.X
+       - 数据：脱敏样本（放到 source/uploads/ 下）
+       - 命令：curl -X POST .../api/analyze -d '{"orderId":"...","subgroupSize":5}'
+       - 预期输出：控制图截图 + 判异说明
+       - 源码：能开源就开源；不能开源就说明原因（如客户合同限制） -->
+
+<p>→ 相关技术笔记：<a href="/2020/07/14/%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6/">数据科学</a></p>
+<hr>
+
+        <h2 id="案例-2-·-Minitab-二次开发实时生成控制图"   >
+          <a href="#案例-2-·-Minitab-二次开发实时生成控制图" class="heading-link"><i class="fas fa-link"></i></a><a href="#案例-2-·-Minitab-二次开发实时生成控制图" class="headerlink" title="案例 2 · Minitab 二次开发实时生成控制图"></a>案例 2 · Minitab 二次开发实时生成控制图</h2>
+      
+    <div class="note-plugin success">
+      <span class="note-plugin__icon note-plugin__icon--success">
+              <i class="fas fa-check-circle"></i>
+            </span>
+      <p>有一个<strong>可演示的交付物</strong>（视频）—— 这在个人站上很稀缺，是本案例最大的资产。</p>
+    </div>
+  
+
+<p><strong>演示</strong>：</p>
+<p>
+        <img   class="lazyload lazyload-gif"
+          src="/images/loading.svg" data-src="https://techmax.com.cn/uploadfile/2021/0226/20210226105352646.jpg" >
+      </p>
+<p><video src='https://techmax.com.cn/public/spc.mp4' type='video/mp4' controls width='100%'></video></p>
+<!-- ⚠️ 注意：上面两个资源都外链 techmax.com.cn。
+     如果那台服务器下线或路径变更，页面会开天窗。
+     建议把图片转存到 source/uploads/，视频如果太大就转存到对象存储或 B 站，
+     然后替换上面的链接。 -->
+
+<p><strong>证据等级</strong>：L1（有演示）→ <!-- TODO(James): 目标至少 L2 --></p>
+
+        <h3 id="决策链-1"   >
+          <a href="#决策链-1" class="heading-link"><i class="fas fa-link"></i></a><a href="#决策链-1" class="headerlink" title="决策链"></a>决策链</h3>
+      <!-- TODO(James): 同案例 1 的 8 项结构。本案例与案例 1 有重叠，
+     写的时候要突出「增量」：相比案例 1，这次多解决了什么问题？
+     是实时性？是图表种类？是并发？还是判异规则的准确性？ -->
+
+<ul>
+<li><strong>场景</strong> <!-- TODO(James) --></li>
+<li><strong>模糊点</strong> <!-- TODO(James) --></li>
+<li><strong>边界（in / out scope）</strong> <!-- TODO(James) --></li>
+<li><strong>关键决策</strong> <!-- TODO(James) --></li>
+<li><strong>交付节奏</strong> <!-- TODO(James) --></li>
+<li><strong>结果（对比基线）</strong> <!-- TODO(James) --></li>
+<li><strong>运营与交接</strong> <!-- TODO(James) --></li>
+<li><strong>复盘</strong> <!-- TODO(James) --></li>
+</ul>
+<p>→ 相关技术笔记：<a href="/2021/06/29/20210629-1/">Minitab 二次开发实时生成控制图</a></p>
+<hr>
+
+        <h2 id="案例-3-·"   >
+          <a href="#案例-3-·" class="heading-link"><i class="fas fa-link"></i></a><a href="#案例-3-·" class="headerlink" title="案例 3 · "></a>案例 3 · <!-- TODO(James): LLM / GenAI 方向 --></h2>
+      
+    <div class="note-plugin warning">
+      <span class="note-plugin__icon note-plugin__icon--warning">
+              <i class="fas fa-exclamation-circle"></i>
+            </span>
+      <p><strong>这是当前最大的缺口，也是优先级最高的待补项。</strong></p><p>FDE 岗位的一手 JD（Anthropic / OpenAI）硬性要求<br>「LLM / GenAI 生产经验的<strong>可指认证据</strong>」：提示工程、agent 开发、<br><strong>评测框架</strong>、RAG、MCP 服务器、规模化部署。</p><p>本案例现在留空。<strong>不要写「正在学习」</strong> —— 那反而暴露缺口。做完了再放上来。</p>
+    </div>
+  
+
+<!-- 建议路径（按投入从低到高，任选其一先把「证据」做出来）：
+
+  1. 【性价比最高】给你已有的 Minitab / SPC 场景接一层 LLM：
+     自然语言提问 → 生成 Minitab 分析参数 → 返回结果解读。
+     关键是要有【评测集】，不是只有一个 demo。
+
+  2. 做一个 MCP 服务器，把 Minitab 分析能力暴露成 MCP tool。
+     这直接命中 Anthropic JD 的关键词，且很适合挂在作品页上。
+
+  3. 【最能差异化】建评测框架：给自己的 LLM 功能建 20–50 条 golden set，
+     报告准确率与回归情况。
+     「评测」是 FDE 六维里最稀缺的能力 —— 大多数候选人只会调 API，
+     不会证明自己的系统真的有效。这一步的性价比最高。
+
+  写完后请同时更新 source/_data/profile.yml 的 projects 段，
+  并把 evidence_level 标成 L2（可复现）。 -->
+
+<hr>
+
+        <h2 id="其他开源-作品"   >
+          <a href="#其他开源-作品" class="heading-link"><i class="fas fa-link"></i></a><a href="#其他开源-作品" class="headerlink" title="其他开源 / 作品"></a>其他开源 / 作品</h2>
+      <!-- TODO(James): 只放「证据完整」的项目，宁少勿滥。真实项目优先，star 数不重要。
+
+     从你的 GitHub 看到这些仓库（可作素材，但目前都还比较薄）：
+       - adymilk/vue-laravel-websocket-demo
+       - adymilk/plink-html-template
+       - adymilk/python_spider
+
+     更该展示的形态是：一个有 README、能按一条命令跑起来、
+     有测试、有数据样例的项目仓库。 -->
+
+<hr>
+
+        <h2 id="关于证据的说明"   >
+          <a href="#关于证据的说明" class="heading-link"><i class="fas fa-link"></i></a><a href="#关于证据的说明" class="headerlink" title="关于证据的说明"></a>关于证据的说明</h2>
+      <p>本站所有案例都标注了<strong>证据等级</strong>（L0–L3）。我倾向于把等级标得保守一些 ——<br>一个标成 L2 且真的能重跑的案例，比三个标成 L3 但经不起追问的案例更有说服力。</p>
+</div></div></main><footer class="site-footer"><div class="site-container site-footer__grid"><div class="site-footer__brand"><p class="site-footer__name">王恒 · James Wang</p><p class="site-footer__tagline" data-zh="工业数字化与 AI 商业化实践者 · 用技术洞察产业，用产品创造价值。" data-en="Industrial Digitalization &amp; AI Practitioner · Turning technology into business value.">工业数字化与 AI 商业化实践者 · 用技术洞察产业，用产品创造价值。</p><div class="site-footer__contact"><button class="copy-btn" type="button" data-copy="adymilk@icloud.com"><span data-zh="复制邮箱：adymilk@icloud.com" data-en="Copy Email: adymilk@icloud.com">复制邮箱：adymilk@icloud.com</span></button><a href="https://github.com/adymilk" target="_blank" rel="noopener">GitHub</a><a href="/atom.xml">RSS</a></div></div><div class="site-footer__nav"><div><h4 data-zh="核心栏目" data-en="Navigation">核心栏目</h4><a href="/about/" data-zh="关于我" data-en="About">关于我</a><a href="/insights/" data-zh="行业观察" data-en="Insights">行业观察</a><a href="/technology/" data-zh="技术实践" data-en="Technology">技术实践</a><a href="/projects/" data-zh="项目作品" data-en="Projects">项目作品</a></div><div><h4 data-zh="延伸与合作" data-en="Connect">延伸与合作</h4><a href="/thoughts/" data-zh="思考随笔" data-en="Thoughts">思考随笔</a><a href="/speaking/" data-zh="演讲与合作" data-en="Speaking">演讲与合作</a><a href="/archives/" data-zh="全部归档" data-en="Archives">全部归档</a><a href="/resume/" data-zh="在线履历" data-en="Resume">在线履历</a></div></div></div><div class="site-container site-footer__bottom"><span>© 2026 王恒 (James Wang). All rights reserved.</span><span data-zh="上海 · 中国" data-en="Shanghai · China">上海 · 中国</span></div></footer><div class="search-modal" id="search-modal" aria-hidden="true"><div class="search-modal__backdrop"></div><div class="search-modal__dialog" role="dialog" aria-modal="true" aria-label="站内搜索"><div class="search-modal__input-wrap"><input class="search-modal__input" id="search-input" type="search" placeholder="搜索文章标题、关键词或技术方案..." autocomplete="off"><button class="icon-btn" id="search-close" type="button" aria-label="关闭搜索">✕</button></div><div class="search-modal__results" id="search-results"></div></div></div><div class="lightbox" id="lightbox" aria-hidden="true"><img class="lightbox__img" id="lightbox-img" alt=""></div><div class="toast" id="toast" role="status" aria-live="polite"></div><script src="/js/brand.js"></script></body></html>

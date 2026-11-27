@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /vendors/
+Disallow: /js/
+Disallow: /css/
+Disallow: /fonts/
+Disallow: /fancybox/
+
+# 注意：不要 Disallow /archives/ —— 它是「技术笔记」入口，
+# 是这个站的主要内容页，屏蔽掉等于放弃收录。
+
+Sitemap: https://adymilk.github.io/sitemap.xml
