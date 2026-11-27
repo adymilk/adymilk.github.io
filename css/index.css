@@ -52,6 +52,8 @@ body {
   line-height: 1.75;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 a {
   color: inherit;
@@ -1049,7 +1051,7 @@ html.nightmode .theme-moon {
   outline: none;
   background: transparent;
   color: var(--text);
-  font-size: 0.95rem;
+  font-size: 1rem;
 }
 .search-modal__results {
   max-height: 360px;
