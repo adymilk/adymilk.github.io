@@ -47,7 +47,7 @@
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/projects/realtime-spc-control-chart/index.html</loc>
+    <loc>https://adymilk.github.io/projects/enterprise-etl-integration/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -65,7 +65,7 @@
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/projects/enterprise-etl-integration/index.html</loc>
+    <loc>https://adymilk.github.io/projects/realtime-spc-control-chart/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -200,15 +200,6 @@
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/categories/index.html</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://adymilk.github.io/archives/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
@@ -219,6 +210,15 @@
   
   <url>
     <loc>https://adymilk.github.io/friends/index.html</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/categories/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -243,13 +243,6 @@
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/tags/PHP/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://adymilk.github.io/tags/ThinkPHP/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -258,6 +251,13 @@
   
   <url>
     <loc>https://adymilk.github.io/tags/Drupal/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/PHP/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
