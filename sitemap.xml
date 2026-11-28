@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://adymilk.github.io/404.html</loc>
+    
+    <lastmod>2026-11-28</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/resume/index.html</loc>
+    
+    <lastmod>2026-11-28</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://adymilk.github.io/2026/11/26/2026-11-26-moat-for-engineers-in-ai-era/</loc>
     
     <lastmod>2026-11-27</lastmod>
@@ -47,6 +65,15 @@
   </url>
   
   <url>
+    <loc>https://adymilk.github.io/projects/enterprise-etl-integration/index.html</loc>
+    
+    <lastmod>2026-11-27</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://adymilk.github.io/projects/industrial-ai-agent-platform/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
@@ -57,15 +84,6 @@
   
   <url>
     <loc>https://adymilk.github.io/projects/realtime-spc-control-chart/index.html</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/projects/enterprise-etl-integration/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -164,7 +182,7 @@
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/resume/index.html</loc>
+    <loc>https://adymilk.github.io/search/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -182,7 +200,7 @@
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/search/index.html</loc>
+    <loc>https://adymilk.github.io/works/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -191,7 +209,7 @@
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/works/index.html</loc>
+    <loc>https://adymilk.github.io/categories/index.html</loc>
     
     <lastmod>2026-11-27</lastmod>
     
@@ -217,19 +235,10 @@
     <priority>0.6</priority>
   </url>
   
-  <url>
-    <loc>https://adymilk.github.io/categories/index.html</loc>
-    
-    <lastmod>2026-11-27</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
 
   <url>
     <loc>https://adymilk.github.io/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -237,133 +246,133 @@
   
   <url>
     <loc>https://adymilk.github.io/tags/Minitab/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/%E6%99%BA%E8%83%BD%E5%88%B6%E9%80%A0/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/AI-Agent/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/SPC/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/PHP/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/RAG/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/MCP/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/%E5%B7%A5%E4%B8%9A%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/tags/%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://adymilk.github.io/tags/ThinkPHP/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://adymilk.github.io/tags/Drupal/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/tags/%E8%81%8C%E4%B8%9A%E5%8F%91%E5%B1%95/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://adymilk.github.io/tags/PHP/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/tags/%E4%BA%A7%E4%B8%9A%E6%95%B0%E5%AD%97%E5%8C%96/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://adymilk.github.io/tags/%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://adymilk.github.io/tags/AI-%E6%97%B6%E4%BB%A3/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://adymilk.github.io/tags/%E6%99%BA%E8%83%BD%E5%88%B6%E9%80%A0/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/AI-Agent/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/SPC/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/RAG/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/MCP/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/%E5%B7%A5%E4%B8%9A%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/%E6%95%B0%E6%8D%AE%E6%9E%B6%E6%9E%84/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://adymilk.github.io/tags/%E4%BA%A7%E5%93%81%E6%88%98%E7%95%A5/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://adymilk.github.io/tags/%E5%95%86%E4%B8%9A%E5%8C%96%E8%90%BD%E5%9C%B0/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://adymilk.github.io/tags/%E5%B7%A5%E4%B8%9A%E6%95%B0%E5%AD%97%E5%8C%96/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://adymilk.github.io/tags/B2B/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/%E8%81%8C%E4%B8%9A%E5%8F%91%E5%B1%95/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/%E4%BA%A7%E4%B8%9A%E6%95%B0%E5%AD%97%E5%8C%96/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/tags/AI-%E6%97%B6%E4%BB%A3/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -372,42 +381,42 @@
   
   <url>
     <loc>https://adymilk.github.io/categories/AI-%E4%B8%8E%E6%95%B0%E6%8D%AE/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/categories/%E5%B7%A5%E4%B8%9A%E6%95%B0%E5%AD%97%E5%8C%96/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://adymilk.github.io/categories/%E5%90%8E%E7%AB%AF%E5%B7%A5%E7%A8%8B/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/categories/%E5%B7%A5%E4%B8%9A%E6%95%B0%E5%AD%97%E5%8C%96/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://adymilk.github.io/categories/AI-Agent/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://adymilk.github.io/categories/AI-%E6%97%B6%E4%BB%A3%E7%9A%84%E4%B8%AA%E4%BA%BA%E7%AB%9E%E4%BA%89%E5%8A%9B/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://adymilk.github.io/categories/%E5%95%86%E4%B8%9A%E6%A8%A1%E5%BC%8F%E4%B8%8E%E5%88%9B%E6%96%B0/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://adymilk.github.io/categories/AI-%E6%97%B6%E4%BB%A3%E7%9A%84%E4%B8%AA%E4%BA%BA%E7%AB%9E%E4%BA%89%E5%8A%9B/</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
