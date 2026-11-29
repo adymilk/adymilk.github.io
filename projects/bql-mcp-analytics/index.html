@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="基于公司对 Minitab 二次开发接口服务 BQL，将 Minitab 专业统计算法封装为 AI Agent 可调用的标准化 MCP 工具，打通自然语言需求到确定性分析结果的完整链路。"><meta name="keywords" content="王恒, James Wang, 工业数字化, AI 商业化, 智能制造, 工业数据分析, AI Agent, SPC, Minitab, 产品创新"><meta name="description" content="基于公司对 Minitab 二次开发接口服务 BQL，将 Minitab 专业统计算法封装为 AI Agent 可调用的标准化 MCP 工具，打通自然语言需求到确定性分析结果的完整链路。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BQL MCP — 面向 AI Agent 的 Minitab 智能统计分析集成">
+<meta property="og:url" content="https://adymilk.github.io/projects/bql-mcp-analytics/index.html">
+<meta property="og:site_name" content="王恒 · James Wang">
+<meta property="og:description" content="基于公司对 Minitab 二次开发接口服务 BQL，将 Minitab 专业统计算法封装为 AI Agent 可调用的标准化 MCP 工具，打通自然语言需求到确定性分析结果的完整链路。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://adymilk.github.io/img/posts/industrial-ai-mcp-boundary.svg">
+<meta property="article:published_time" content="2026-11-28T16:00:00.000Z">
+<meta property="article:modified_time" content="2026-11-29T04:17:36.347Z">
+<meta property="article:author" content="王恒">
+<meta property="article:tag" content="王恒, James Wang, 工业数字化, AI 商业化, 智能制造, 工业数据分析, AI Agent, SPC, Minitab, 产品创新">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://adymilk.github.io/img/posts/industrial-ai-mcp-boundary.svg"><title>BQL MCP — 面向 AI Agent 的 Minitab 智能统计分析集成 — 王恒 · James Wang</title><link rel="canonical" href="https://adymilk.github.io/projects/bql-mcp-analytics/index.html"><link rel="icon" href="/images/icons/favicon-16x16.png" type="image/png" sizes="16x16"><link rel="icon" href="/images/icons/favicon-32x32.png" type="image/png" sizes="32x32"><link rel="stylesheet" href="/css/index.2c1f75e3.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"王恒","alternateName":"James Wang","jobTitle":"Industrial Digitalization & AI Practitioner","url":"https://adymilk.github.io"}</script><script>(function() {
+  try {
+    var t = localStorage.getItem('site-theme');
+    if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('nightmode');
+    }
+    var l = localStorage.getItem('site-lang');
+    if (l === 'en') document.documentElement.setAttribute('data-lang', 'en');
+  } catch (e) {}
+})();</script><meta name="generator" content="Hexo 5.4.2"><link rel="alternate" href="/atom.xml" title="王恒 · James Wang" type="application/atom+xml">
+</head><body><header class="site-header" id="site-header"><div class="site-container site-header__inner"><a class="site-brand" href="/"><span class="site-brand__name" data-zh="王恒" data-en="James Wang">王恒</span><span class="site-brand__tag" data-zh="AI &amp; 工业数字化" data-en="Industrial AI">AI &amp; 工业数字化</span></a><nav class="site-nav" aria-label="主导航"><a class="site-nav__link" href="/" data-zh="首页" data-en="HOME">首页</a><a class="site-nav__link" href="/about/" data-zh="关于我" data-en="ABOUT">关于我</a><a class="site-nav__link" href="/resume/" data-zh="职业简历" data-en="RESUME">职业简历</a><a class="site-nav__link" href="/insights/" data-zh="行业观察" data-en="INSIGHTS">行业观察</a><a class="site-nav__link" href="/technology/" data-zh="技术实践" data-en="TECHNOLOGY">技术实践</a><a class="site-nav__link is-active" href="/projects/" data-zh="项目作品" data-en="PROJECTS">项目作品</a><a class="site-nav__link" href="/thoughts/" data-zh="思考随笔" data-en="THOUGHTS">思考随笔</a><a class="site-nav__link" href="/speaking/" data-zh="演讲与合作" data-en="SPEAKING">演讲与合作</a></nav><div class="site-controls"><button class="icon-btn" id="search-trigger" type="button" aria-label="搜索文章" title="搜索"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg></button><button class="lang-btn" id="lang-toggle" type="button" aria-label="切换中英文" title="中 / EN">EN</button><button class="icon-btn" id="theme-toggle" type="button" aria-label="切换明暗主题" title="切换明暗主题"><svg class="theme-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg><svg class="theme-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></button><a class="contact-cta" href="mailto:adymilk@icloud.com?subject=个人品牌网站合作与交流" data-zh="联系合作" data-en="Contact">联系合作</a><button class="menu-btn" id="drawer-open" type="button" aria-label="打开菜单"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="7" y2="7"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="17" y2="17"></line></svg></button></div></div></header><div class="mobile-drawer" id="mobile-drawer" aria-hidden="true"><div class="mobile-drawer__backdrop"></div><div class="mobile-drawer__panel"><div class="mobile-drawer__head"><span class="site-brand__name" data-zh="导航菜单" data-en="Navigation">导航菜单</span><button class="icon-btn" id="drawer-close" type="button" aria-label="关闭菜单"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"></path></svg></button></div><nav class="mobile-drawer__nav"><a href="/" data-zh="HOME / 首页" data-en="HOME">HOME / 首页</a><a href="/about/" data-zh="ABOUT / 关于我" data-en="ABOUT">ABOUT / 关于我</a><a href="/resume/" data-zh="RESUME / 职业简历" data-en="RESUME">RESUME / 职业简历</a><a href="/insights/" data-zh="INSIGHTS / 行业观察" data-en="INSIGHTS">INSIGHTS / 行业观察</a><a href="/technology/" data-zh="TECHNOLOGY / 技术实践" data-en="TECHNOLOGY">TECHNOLOGY / 技术实践</a><a href="/projects/" data-zh="PROJECTS / 项目作品" data-en="PROJECTS">PROJECTS / 项目作品</a><a href="/thoughts/" data-zh="THOUGHTS / 思考随笔" data-en="THOUGHTS">THOUGHTS / 思考随笔</a><a href="/speaking/" data-zh="SPEAKING / 演讲与合作" data-en="SPEAKING">SPEAKING / 演讲与合作</a></nav></div></div><main class="site-main"><section class="channel-hero"><div class="site-container"><a class="back-link" href="/projects/">← 返回全部项目 / All Projects</a><div style="margin-top:14px"><span class="eyebrow">PROJECT CASE · 05</span><h1 class="channel-hero__title">BQL MCP — 面向 AI Agent 的 Minitab 智能统计分析集成</h1><p class="channel-hero__desc">基于公司对 Minitab 二次开发接口服务 BQL，将 Minitab 专业统计算法封装为 AI Agent 可调用的标准化 MCP 工具，打通自然语言需求到确定性分析结果的完整链路。</p></div></div></section><section class="site-container project-body"><div class="project-layout"><article class="prose project-main"><p><img src="/img/posts/industrial-ai-mcp-boundary.svg" alt="大模型与确定性统计引擎的职责边界" width="960" height="540" loading="lazy" decoding="async"></p>
+
+        <h2 id="1-项目背景"   >
+          <a href="#1-项目背景" class="heading-link" aria-label="章节锚点链接"><i class="fas fa-link"></i></a><a href="#1-项目背景" class="headerlink" title="1. 项目背景"></a>1. 项目背景</h2>
+      <p>企业级 AI Agent 正在从「问答演示」走向「可执行业务工作流」。在工业质量分析场景中，Minitab 等桌面统计软件承载着成熟、可审计的统计算法能力，但这些能力长期以单机界面或专有接口形式存在，难以被大模型与业务应用直接、安全、并发地调用。</p>
+<p><strong>BQL 是公司针对工业统计分析软件 Minitab 进行二次开发形成的接口服务</strong>，封装了 Minitab 的统计计算调用与结果回传能力，使上层系统无需直接操作桌面软件即可使用其算法。本项目即在 BQL 之上设计并实现 MCP（Model Context Protocol）接入能力，把 Minitab 专业统计分析算法转化为 AI Agent 可调用的标准化工具，使用户通过自然语言描述分析需求，即可由 Agent 自动完成工具选择、参数传递与结果返回。</p>
+<ul>
+<li><strong>所属领域</strong>：AI Agent 集成 / 工业统计分析 / MCP 工具化</li>
+<li><strong>项目角色</strong>：产品规划 / 技术架构设计 / AI 应用集成</li>
+<li><strong>当前阶段</strong>：能力建设与应用场景持续验证</li>
+</ul>
+
+        <h2 id="2-业务痛点"   >
+          <a href="#2-业务痛点" class="heading-link" aria-label="章节锚点链接"><i class="fas fa-link"></i></a><a href="#2-业务痛点" class="headerlink" title="2. 业务痛点"></a>2. 业务痛点</h2>
+      <ul>
+<li><strong>交互门槛高</strong>：传统统计软件依赖专业操作知识，业务人员需要理解分析类型、子组参数与判异规则才能完成一次分析。</li>
+<li><strong>调用链路割裂</strong>：已有 BQL（Minitab 二次开发接口服务）主要面向传统系统调用，缺少面向 AI Agent 的标准工具描述、参数契约与结果协议。</li>
+<li><strong>能力难以复用</strong>：Minitab 算法能力被封装在特定产品流程内，不同 Agent 和业务应用重复对接，无法形成统一工具资产。</li>
+<li><strong>确定性风险</strong>：统计数值必须由确定性引擎计算，不能交由大模型生成，否则无法满足工业场景对准确性与可审计性的要求。</li>
+</ul>
+
+        <h2 id="3-解决方案"   >
+          <a href="#3-解决方案" class="heading-link" aria-label="章节锚点链接"><i class="fas fa-link"></i></a><a href="#3-解决方案" class="headerlink" title="3. 解决方案"></a>3. 解决方案</h2>
+      <p>以「<strong>计算确定性、推理智能化</strong>」为设计原则，构建 BQL 到 AI Agent 的标准化接入层：</p>
+<ul>
+<li><strong>MCP 工具封装</strong>：基于 MCP 协议将 BQL 统计分析接口封装为 Agent 可发现、可调用的标准化工具，统一工具描述、参数 Schema 与返回结果格式。</li>
+<li><strong>自然语言到结构化请求</strong>：由 Agent 识别用户的分析意图，抽取分析类型、数据范围、分组维度等参数，并通过强类型校验后再调用工具；缺参时主动澄清。</li>
+<li><strong>确定性执行边界</strong>：所有数值计算由 BQL / Minitab 统计引擎完成，Agent 只负责意图理解、工具路由和结果解读，杜绝模型直接编造统计结论。</li>
+<li><strong>统一结果回传</strong>：将统计结果、图表与关键结论以结构化形式返回，便于 Agent 生成解读摘要，也便于业务系统直接消费。</li>
+</ul>
+
+        <h2 id="4-系统架构"   >
+          <a href="#4-系统架构" class="heading-link" aria-label="章节锚点链接"><i class="fas fa-link"></i></a><a href="#4-系统架构" class="headerlink" title="4. 系统架构"></a>4. 系统架构</h2>
+      <figure class="highlight text"><div class="table-container"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line">[用户自然语言分析需求]</span><br><span class="line">        │</span><br><span class="line">        ▼</span><br><span class="line">[AI Agent：意图识别 / 参数抽取 / 缺参澄清]</span><br><span class="line">        │  结构化参数（Schema 校验）</span><br><span class="line">        ▼</span><br><span class="line">[MCP 工具层：BQL 统计分析工具集]</span><br><span class="line">        │  标准化调用</span><br><span class="line">        ▼</span><br><span class="line">[BQL 接口服务（Minitab 二次开发） → Minitab 统计引擎]</span><br><span class="line">        │</span><br><span class="line">        ▼</span><br><span class="line">[结构化结果与图表 → Agent 解读 / 业务应用消费]</span><br></pre></td></tr></table></div></figure>
+
+<p>MCP 工具层是本次架构的关键边界：向上为不同 Agent 提供统一、可复用的工具契约，向下复用 BQL 已有的算法与工程能力，避免重复建设统计内核。</p>
+
+        <h2 id="5-核心能力"   >
+          <a href="#5-核心能力" class="heading-link" aria-label="章节锚点链接"><i class="fas fa-link"></i></a><a href="#5-核心能力" class="headerlink" title="5. 核心能力"></a>5. 核心能力</h2>
+      <ul>
+<li><strong>需求识别与工具路由</strong>：将「帮我按产线和月份做一次过程能力分析」这类自然语言请求，映射为明确的统计工具与参数组合。</li>
+<li><strong>参数传递与校验</strong>：通过工具 Schema 约束参数类型与必填项，降低模型自由发挥带来的调用失败率。</li>
+<li><strong>统计分析能力复用</strong>：复用 BQL 现有 Minitab 算法能力，使专业统计分析以标准工具形式被多个 AI Agent 和业务应用集成。</li>
+<li><strong>多应用可集成</strong>：工具契约与调用方式解耦，便于后续接入不同 Agent 框架和企业业务系统。</li>
+</ul>
+
+        <h2 id="6-阶段价值与定位"   >
+          <a href="#6-阶段价值与定位" class="heading-link" aria-label="章节锚点链接"><i class="fas fa-link"></i></a><a href="#6-阶段价值与定位" class="headerlink" title="6. 阶段价值与定位"></a>6. 阶段价值与定位</h2>
+      <ul>
+<li><p>建立 BQL 统计能力面向 AI Agent 的标准化接入范式，降低专业统计分析的使用门槛。</p>
+</li>
+<li><p>沉淀可复用的 MCP 工具资产，使统计能力从「单一产品功能」转变为「可被多 Agent 调用的服务能力」。</p>
+</li>
+<li><p>探索传统工业统计分析软件从菜单式操作向 Agent 驱动的自然语言交互演进，拓展 BQL 的技术集成能力与产品应用场景。</p>
+</li>
+<li><p>该方向目前处于能力建设与场景验证阶段，后续将持续完善工具覆盖度、参数鲁棒性与调用可观测性。</p>
+</li>
+<li><p><strong>与相邻案例的分工</strong>：本项目聚焦 <strong>BQL / Minitab 统计能力的具体工具化集成与调用链路交付</strong>；<a href="/projects/industrial-ai-agent-platform/">工业数据分析 AI Agent 与企业知识工作流探索</a> 则聚焦 RAG 知识检索、评测闭环与方法论架构，两者视角不同、互为补充。</p>
+</li>
+<li><p><strong>延伸阅读</strong>：<a href="/2026/11/22/2026-11-22-enterprise-industrial-ai-architecture/">企业级工业 AI 应用架构实践：RAG、MCP 与评测闭环如何协同</a> · <a href="/projects/industrial-ai-agent-platform/">工业数据分析 AI Agent 与企业知识工作流探索</a></p>
+</li>
+</ul>
+
+        <h2 id="7-经验总结"   >
+          <a href="#7-经验总结" class="heading-link" aria-label="章节锚点链接"><i class="fas fa-link"></i></a><a href="#7-经验总结" class="headerlink" title="7. 经验总结"></a>7. 经验总结</h2>
+      <ul>
+<li><strong>先定边界，再谈智能</strong>：MCP 的价值不只是「让模型能调工具」，而是用明确的工具契约把概率推理与确定性计算隔离开来。</li>
+<li><strong>工具粒度决定复用上限</strong>：工具封装过细会增加 Agent 路由难度，过粗则丧失灵活性；需要围绕真实分析任务划分工具边界。</li>
+<li><strong>可复用比可演示更重要</strong>：一次成功的自然语言分析不算落地，能否被不同 Agent 和业务应用稳定复用，才是衡量集成能力的关键。</li>
+</ul>
+<nav class="post-nav" aria-label="项目切换"><a class="post-nav__item" href="/projects/industrial-ai-agent-platform/"><span class="post-nav__label">← 上一个项目</span><span class="post-nav__title">工业数据分析 AI Agent 与企业知识工作流探索</span></a><a class="post-nav__item post-nav__item--next" href="/projects/enterprise-etl-integration/"><span class="post-nav__label">下一个项目 →</span><span class="post-nav__title">BSA Data Hub 企业多源异构数据集成与 ETL 架构</span></a></nav></article><aside class="project-aside"><div class="aside-card"><span class="eyebrow">CASE METADATA</span><div class="meta-rows"><div class="meta-row"><span class="meta-row__label">所属领域</span><span class="meta-row__val">AI Agent 产品探索</span></div><div class="meta-row"><span class="meta-row__label">当前状态</span><span class="meta-row__val">能力建设与场景验证</span></div></div><div class="aside-card__tags"><span class="filter-chip aside-card__tag">MCP 工具化</span><span class="filter-chip aside-card__tag">AI Agent 集成</span><span class="filter-chip aside-card__tag">Minitab 统计分析</span><span class="filter-chip aside-card__tag">自然语言分析</span></div><div class="aside-card__cta-box"><p class="aside-card__cta-desc">对工业软件集成或 AI 落地架构感兴趣？</p><a class="btn btn--primary aside-card__cta-btn" href="mailto:adymilk@icloud.com?subject=个人品牌网站合作与交流">预约交流与合作</a></div></div></aside></div></section></main><footer class="site-footer"><div class="site-container site-footer__grid"><div class="site-footer__brand"><p class="site-footer__name">王恒 · James Wang</p><p class="site-footer__tagline" data-zh="工业数字化与 AI 商业化实践者 · 用技术洞察产业，用产品创造价值。" data-en="Industrial Digitalization &amp; AI Practitioner · Turning technology into business value.">工业数字化与 AI 商业化实践者 · 用技术洞察产业，用产品创造价值。</p><div class="site-footer__contact"><button class="copy-btn" type="button" data-copy="adymilk@icloud.com"><span data-zh="复制邮箱：adymilk@icloud.com" data-en="Copy Email: adymilk@icloud.com">复制邮箱：adymilk@icloud.com</span></button><a href="https://github.com/adymilk" target="_blank" rel="noopener">GitHub</a><a href="/atom.xml">RSS</a></div></div><div class="site-footer__nav"><div><p class="site-footer__heading" data-zh="核心栏目" data-en="Navigation">核心栏目</p><a href="/about/" data-zh="关于我" data-en="About">关于我</a><a href="/resume/" data-zh="职业简历" data-en="Resume">职业简历</a><a href="/insights/" data-zh="行业观察" data-en="Insights">行业观察</a><a href="/projects/" data-zh="项目作品" data-en="Projects">项目作品</a></div><div><p class="site-footer__heading" data-zh="延伸与合作" data-en="Connect">延伸与合作</p><a href="/technology/" data-zh="技术实践" data-en="Technology">技术实践</a><a href="/thoughts/" data-zh="思考随笔" data-en="Thoughts">思考随笔</a><a href="/speaking/" data-zh="演讲与合作" data-en="Speaking">演讲与合作</a><a href="/archives/" data-zh="全部归档" data-en="Archives">全部归档</a></div></div></div><div class="site-container site-footer__bottom"><span>© 2026 王恒 (James Wang). All rights reserved.</span><span data-zh="上海 · 中国" data-en="Shanghai · China">上海 · 中国</span></div></footer><div class="search-modal" id="search-modal" aria-hidden="true"><div class="search-modal__backdrop"></div><div class="search-modal__dialog" role="dialog" aria-modal="true" aria-label="站内搜索"><div class="search-modal__input-wrap"><input class="search-modal__input" id="search-input" type="search" placeholder="搜索文章标题、关键词或技术方案..." autocomplete="off"><button class="icon-btn" id="search-close" type="button" aria-label="关闭搜索">✕</button></div><div class="search-modal__results" id="search-results"></div></div></div><div class="lightbox" id="lightbox" aria-hidden="true"><img class="lightbox__img" id="lightbox-img" alt="" loading="lazy" decoding="async"></div><div class="toast" id="toast" role="status" aria-live="polite"></div><script defer src="/js/brand.a1a1b616.js"></script></body></html>
