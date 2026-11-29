@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <marker id="arr-e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2B5B84"/>
+    </marker>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; fill: #2B5B84; }
+      .title { font-size: 20px; font-weight: 700; fill: #111827; }
+      .sub { font-size: 12.5px; fill: #4B5563; }
+      .num { font-size: 11px; font-weight: 700; fill: #2B5B84; }
+      .ct { font-size: 13.5px; font-weight: 700; fill: #111827; }
+      .cb { font-size: 11.5px; fill: #4B5563; }
+      .gate { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+  </defs>
+
+  <rect width="960" height="540" fill="#FAFAFA"/>
+  <rect x="24" y="24" width="912" height="492" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"/>
+
+  <text x="52" y="60" class="font eyebrow">EVALUATION &amp; RELEASE GATE · 企业级 AI 回归评测闭环</text>
+  <text x="52" y="88" class="font title">如何用 Golden Set 评测门禁避免“改一行 Prompt 崩掉旧场景”？</text>
+  <text x="52" y="110" class="font sub">把工业 AI 从“凭感觉调 Prompt 的 Demo”推进到“可回归、可度量的工程系统”</text>
+
+  <!-- 4 Pipeline Steps -->
+  <rect x="52" y="142" width="194" height="148" rx="8" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <text x="68" y="168" class="font num">01 / GOLDEN SET</text>
+  <text x="68" y="191" class="font ct">构建行业评测基线</text>
+  <text x="68" y="214" class="font cb">• 覆盖高频 SPC/MSA 查询</text>
+  <text x="68" y="234" class="font cb">• 纳入缺参/越权/脏问边界</text>
+  <text x="68" y="254" class="font cb">• 标注标准 JSON 与 SOP 出处</text>
+  <text x="68" y="274" class="font cb">• 随线上 Bad Case 持续扩充</text>
+
+  <line x1="246" y1="216" x2="274" y2="216" stroke="#2B5B84" stroke-width="1.8" marker-end="url(#arr-e)"/>
+
+  <rect x="280" y="142" width="194" height="148" rx="8" fill="#EEF4F9" stroke="#B6CFE4"/>
+  <text x="296" y="168" class="font num">02 / AUTO RUNNER</text>
+  <text x="296" y="191" class="font ct">变更自动触发回归</text>
+  <text x="296" y="214" class="font cb">• 修改 Prompt 或检索权重</text>
+  <text x="296" y="234" class="font cb">• 切换/升级底层模型版本</text>
+  <text x="296" y="254" class="font cb">• 新增或调整 MCP Tool 字段</text>
+  <text x="296" y="274" class="font cb">• 自动回放全量样本并记录</text>
+
+  <line x1="474" y1="216" x2="502" y2="216" stroke="#2B5B84" stroke-width="1.8" marker-end="url(#arr-e)"/>
+
+  <rect x="508" y="142" width="194" height="148" rx="8" fill="#EEF4F9" stroke="#B6CFE4"/>
+  <text x="524" y="168" class="font num">03 / 4-AXIS SCORING</text>
+  <text x="524" y="191" class="font ct">四维自动化打分</text>
+  <text x="524" y="214" class="font cb">• 参数提取与 Schema 合规率</text>
+  <text x="524" y="234" class="font cb">• 工具路由与缺参反问准确率</text>
+  <text x="524" y="254" class="font cb">• 数值 100% 零幻觉强比对</text>
+  <text x="524" y="274" class="font cb">• SOP 引用忠实度与时效性</text>
+
+  <line x1="702" y1="216" x2="730" y2="216" stroke="#2B5B84" stroke-width="1.8" marker-end="url(#arr-e)"/>
+
+  <rect x="736" y="142" width="172" height="148" rx="8" fill="#111827"/>
+  <text x="752" y="170" class="font gate">04 / RELEASE GATE</text>
+  <text x="752" y="196" class="font gate" opacity="0.9">CI/CD 上线门禁</text>
+  <text x="752" y="222" class="font" fill="#D1D5DB" font-size="11.5px">✓ 数值零幻觉达标</text>
+  <text x="752" y="242" class="font" fill="#D1D5DB" font-size="11.5px">✓ 核心路由无退化</text>
+  <text x="752" y="262" class="font" fill="#93C5FD" font-size="11.5px">→ 允许灰度发布</text>
+  <text x="752" y="279" class="font" fill="#FCA5A5" font-size="11.5px">✕ 否则自动阻断</text>
+
+  <!-- Feedback Loop Box -->
+  <rect x="52" y="330" width="856" height="150" rx="8" fill="#F9FAFB" stroke="#E5E7EB"/>
+  <text x="74" y="360" class="font ct">上线后可观测与持续飞轮（Observability &amp; Continuous Improvement）</text>
+
+  <rect x="74" y="378" width="254" height="82" rx="6" fill="#FFFFFF" stroke="#D1D5DB"/>
+  <text x="90" y="402" class="font num">TRACE 链路日志</text>
+  <text x="90" y="422" class="font cb">记录原始提问、检索切片、MCP</text>
+  <text x="90" y="440" class="font cb">入参出参、响应耗时与模型版本</text>
+
+  <rect x="353" y="378" width="254" height="82" rx="6" fill="#FFFFFF" stroke="#D1D5DB"/>
+  <text x="369" y="402" class="font num">BAD CASE 人工复核</text>
+  <text x="369" y="422" class="font cb">一线工程师点踩或修正的回答</text>
+  <text x="369" y="440" class="font cb">定期脱敏抽检并归因分类</text>
+
+  <rect x="632" y="378" width="254" height="82" rx="6" fill="#FFFFFF" stroke="#D1D5DB"/>
+  <text x="648" y="402" class="font num">反哺评测集与知识库</text>
+  <text x="648" y="422" class="font cb">新增边界用例写入 Golden Set</text>
+  <text x="648" y="440" class="font cb">同步补齐缺失的产线 SOP 规则</text>
+</svg>

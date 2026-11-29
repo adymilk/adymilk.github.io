@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <marker id="arr-m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2B5B84"/>
+    </marker>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; fill: #2B5B84; }
+      .title { font-size: 20px; font-weight: 700; fill: #111827; }
+      .sub { font-size: 12.5px; fill: #4B5563; }
+      .zone-t { font-size: 13.5px; font-weight: 700; fill: #FFFFFF; }
+      .card-t { font-size: 13px; font-weight: 700; fill: #111827; }
+      .card-b { font-size: 11.5px; fill: #4B5563; }
+      .rule { font-size: 11.5px; font-weight: 600; fill: #991B1B; }
+      .ok { font-size: 11.5px; font-weight: 600; fill: #1E4363; }
+    </style>
+  </defs>
+
+  <rect width="960" height="540" fill="#FAFAFA"/>
+  <rect x="24" y="24" width="912" height="492" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"/>
+
+  <text x="52" y="60" class="font eyebrow">DETERMINISTIC BOUNDARY · 计算确定性与推理智能化的硬隔离</text>
+  <text x="52" y="88" class="font title">工业 AI 应用中，大模型与确定性统计引擎的职责边界</text>
+  <text x="52" y="110" class="font sub">核心原则：LLM 负责意图理解、参数编排与归因解释；一切数据查询与数值计算必须经由 MCP 工具执行</text>
+
+  <!-- Left Zone: Probabilistic LLM -->
+  <rect x="52" y="136" width="380" height="304" rx="8" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <rect x="52" y="136" width="380" height="38" rx="8" fill="#374151"/>
+  <text x="72" y="160" class="font zone-t">概率推理区（LLM + Agent 编排层）</text>
+
+  <rect x="70" y="190" width="344" height="66" rx="6" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="86" y="213" class="font card-t">1. 自然语言意图识别与缺参反问</text>
+  <text x="86" y="233" class="font card-b">提取产线、CTQ 特性、时间窗口；缺关键参数时主动澄清</text>
+
+  <rect x="70" y="268" width="344" height="66" rx="6" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="86" y="291" class="font card-t">2. Metadata-Filtered RAG 知识召回</text>
+  <text x="86" y="311" class="font card-b">按产线/工序/生效状态过滤，仅召回现行有效 SOP 与历史 OCAP</text>
+
+  <rect x="70" y="346" width="344" height="76" rx="6" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="86" y="370" class="font rule">红线禁区（严禁由 LLM 直接执行）</text>
+  <text x="86" y="391" class="font card-b">✕ 严禁直连生产数据库生成任意 SQL</text>
+  <text x="86" y="409" class="font card-b">✕ 严禁由模型估算均值、标准差、Cp/Cpk 或判异点数</text>
+
+  <!-- Middle Bridge: MCP Contract -->
+  <rect x="448" y="212" width="64" height="152" rx="6" fill="#2B5B84"/>
+  <text x="480" y="266" text-anchor="middle" class="font zone-t">MCP</text>
+  <text x="480" y="286" text-anchor="middle" class="font zone-t">强类型</text>
+  <text x="480" y="306" text-anchor="middle" class="font zone-t">契约</text>
+  <text x="480" y="326" text-anchor="middle" class="font zone-t">网关</text>
+
+  <line x1="432" y1="262" x2="446" y2="262" stroke="#2B5B84" stroke-width="2" marker-end="url(#arr-m)"/>
+  <line x1="512" y1="262" x2="526" y2="262" stroke="#2B5B84" stroke-width="2" marker-end="url(#arr-m)"/>
+  <line x1="528" y1="316" x2="514" y2="316" stroke="#2B5B84" stroke-width="2" marker-end="url(#arr-m)"/>
+  <line x1="448" y1="316" x2="434" y2="316" stroke="#2B5B84" stroke-width="2" marker-end="url(#arr-m)"/>
+
+  <!-- Right Zone: Deterministic Execution -->
+  <rect x="528" y="136" width="380" height="304" rx="8" fill="#EEF4F9" stroke="#B6CFE4"/>
+  <rect x="528" y="136" width="380" height="38" rx="8" fill="#2B5B84"/>
+  <text x="548" y="160" class="font zone-t">确定性执行区（只读视图 + 统计内核）</text>
+
+  <rect x="546" y="190" width="344" height="66" rx="6" fill="#FFFFFF" stroke="#B6CFE4"/>
+  <text x="562" y="213" class="font card-t">1. Schema 参数强校验与权限隔离</text>
+  <text x="562" y="233" class="font card-b">校验枚举值与角色权限，仅访问脱敏只读聚合视图</text>
+
+  <rect x="546" y="268" width="344" height="66" rx="6" fill="#FFFFFF" stroke="#B6CFE4"/>
+  <text x="562" y="291" class="font card-t">2. Python / Minitab 统计内核计算</text>
+  <text x="562" y="311" class="font card-b">精确计算控制限、Nelson 判异点、Cpk/Ppk 与 MSA GR&amp;R</text>
+
+  <rect x="546" y="346" width="344" height="76" rx="6" fill="#FFFFFF" stroke="#B6CFE4"/>
+  <text x="562" y="370" class="font ok">确定性返回载荷（100% 可复现与审计）</text>
+  <text x="562" y="391" class="font card-b">✓ 结构化 JSON 指标 + 异常点位列表 + 原始数据溯源 ID</text>
+  <text x="562" y="409" class="font card-b">✓ 最终回答与工具返回数值执行自动一致性比对</text>
+
+  <!-- Bottom Footnote -->
+  <rect x="52" y="456" width="856" height="38" rx="6" fill="#F3F6F9" stroke="#D1D5DB"/>
+  <text x="72" y="480" class="font sub">工程底线：任何脱离确定性工具边界的工业 AI 问答，在质量放行与客户审厂场景中都不具备生产可用性。</text>
+</svg>
