@@ -3171,3 +3171,34 @@ body {
   background: var(--accent-soft);
   color: var(--accent);
 }
+/* Homepage Hero Executive Proof Strip */
+.hero__proof {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.hero__proof-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.hero__proof-item strong {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+.hero__proof-item span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.35;
+}
+@media (max-width: 640px) {
+  .hero__proof {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 12px;
+  }
+}
